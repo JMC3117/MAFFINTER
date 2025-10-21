@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pedidos Maffinter</title>
+
+  <!-- Icono en pestaña -->
+  <link rel="icon" href="icon-192.png" />
+
+  <!-- Manifest para PWA -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Meta viewport para responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Estilos básicos -->
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0 20px;
+      background: #f5f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    img.logo {
+      width: 150px;
+      max-width: 80vw;
+      margin-bottom: 30px;
+    }
+    h1 {
+      margin-bottom: 10px;
+      color: #800000; /* Granate */
+      font-weight: 700;
+    }
+    p {
+      margin-bottom: 40px;
+      font-size: 1.2em;
+    }
+    a.button {
+      background-color: #800000; /* Granate */
+      color: white;
+      padding: 15px 40px;
+      text-decoration: none;
+      font-size: 1.3em;
+      border-radius: 8px;
+      box-shadow: 0 5px 10px rgba(128,0,0,0.3);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      display: inline-block;
+    }
+    a.button:hover {
+      background-color: #5a0000; /* Granate más oscuro */
+      box-shadow: 0 7px 15px rgba(90,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo Maffinter (cambia icon.png por tu logo real) -->
+  <img class="logo" src="icon-192.png" alt="Logo Maffinter" />
+
+  <h1>Pedidos Maffinter</h1>
+  <p>Para rellenar el formulario, pulsa el botón de abajo.</p>
+
+  <!-- Enlace al formulario -->
+  <a class="button" href="https://forms.office.com/e/NULLjMu1Qi" target="_blank" rel="noopener noreferrer">
+    Abrir formulario
+  </a>
+</body>
+</html>
